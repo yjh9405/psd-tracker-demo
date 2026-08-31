@@ -1,0 +1,11 @@
+# 원본 SAP 스냅샷 형식(.xlsx)은 데모 데이터라도 무조건 제외한다.
+# (data/psd_log.csv, data/closed.csv는 make_demo_data.py가 생성한 합성 데이터라
+#  공개 배포를 위해 일부러 커밋 대상에 포함한다.)
+*.xlsx
+
+# 비밀번호 등 비밀값
+.streamlit/secrets.toml
+
+# 파이썬 캐시
+__pycache__/
+*.pyc
